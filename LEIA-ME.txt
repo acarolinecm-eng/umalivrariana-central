@@ -1,0 +1,14 @@
+UMALIVRARIANA — PACOTE PARA GITHUB PAGES
+
+Repositório: https://github.com/acarolinecm-eng/umalivrariana-central
+Endereço esperado: https://acarolinecm-eng.github.io/umalivrariana-central/
+
+PUBLICAÇÃO:
+1. Abra a aba Code do repositório.
+2. Clique em Add file > Upload files.
+3. Arraste TODOS os arquivos desta pasta: index.html, manifest.webmanifest, sw.js, icon-192.png e icon-512.png.
+4. Faça Commit changes na branch main.
+5. Aguarde o GitHub Pages atualizar.
+
+BACKUP:
+Antes de migrar, exporte o backup JSON da versão antiga. Depois de abrir a versão publicada, use Importar backup para restaurar os dados. O armazenamento do novo endereço é separado. Faça backups periódicos.

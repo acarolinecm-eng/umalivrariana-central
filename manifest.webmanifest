@@ -1,0 +1,26 @@
+{
+  "id": "/umalivrariana-central/",
+  "name": "Umalivrariana | Central de Conteúdo",
+  "short_name": "Umalivrariana",
+  "description": "Ideias, pautas e calendário editorial.",
+  "start_url": "/umalivrariana-central/",
+  "scope": "/umalivrariana-central/",
+  "display": "standalone",
+  "background_color": "#F3EADF",
+  "theme_color": "#762F3C",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/umalivrariana-central/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/umalivrariana-central/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
